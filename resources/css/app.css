@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: 'Figtree', ui-sans-serif, system-ui, sans-serif;
+
+    --color-primary: #1a4731;
+    --color-primary-light: #2d6b4d;
+    --color-primary-dark: #0f2d1f;
+    --color-secondary: #f5e6cc;
+    --color-secondary-dark: #e8d4b0;
+    --color-accent: #ff6b6b;
+    --color-accent-dark: #e55555;
+}

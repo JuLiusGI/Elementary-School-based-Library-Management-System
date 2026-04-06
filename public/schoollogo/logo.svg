@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <circle cx="100" cy="100" r="96" fill="#1a4731" stroke="#0f2d1f" stroke-width="4"/>
+  <!-- Open book -->
+  <g transform="translate(100,105)">
+    <!-- Left page -->
+    <path d="M-8,-25 Q-8,-30 -45,-35 Q-55,-36 -55,-28 L-55,15 Q-55,22 -45,21 Q-8,17 -8,12 Z" fill="#f5e6cc" stroke="#e8d4b0" stroke-width="1.5"/>
+    <!-- Right page -->
+    <path d="M8,-25 Q8,-30 45,-35 Q55,-36 55,-28 L55,15 Q55,22 45,21 Q8,17 8,12 Z" fill="#f5e6cc" stroke="#e8d4b0" stroke-width="1.5"/>
+    <!-- Spine -->
+    <path d="M-8,-25 Q0,-20 8,-25 L8,12 Q0,8 -8,12 Z" fill="#e8d4b0"/>
+    <!-- Left page lines -->
+    <line x1="-45" y1="-20" x2="-15" y2="-17" stroke="#c4b08a" stroke-width="1" stroke-linecap="round"/>
+    <line x1="-45" y1="-12" x2="-15" y2="-9" stroke="#c4b08a" stroke-width="1" stroke-linecap="round"/>
+    <line x1="-45" y1="-4" x2="-15" y2="-1" stroke="#c4b08a" stroke-width="1" stroke-linecap="round"/>
+    <line x1="-45" y1="4" x2="-15" y2="7" stroke="#c4b08a" stroke-width="1" stroke-linecap="round"/>
+    <!-- Right page lines -->
+    <line x1="45" y1="-20" x2="15" y2="-17" stroke="#c4b08a" stroke-width="1" stroke-linecap="round"/>
+    <line x1="45" y1="-12" x2="15" y2="-9" stroke="#c4b08a" stroke-width="1" stroke-linecap="round"/>
+    <line x1="45" y1="-4" x2="15" y2="-1" stroke="#c4b08a" stroke-width="1" stroke-linecap="round"/>
+    <line x1="45" y1="4" x2="15" y2="7" stroke="#c4b08a" stroke-width="1" stroke-linecap="round"/>
+  </g>
+  <!-- "Library" text arc -->
+  <text x="100" y="58" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#f5e6cc" letter-spacing="3">LIBRARY</text>
+  <text x="100" y="165" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#c4d4cc" letter-spacing="1">MANAGEMENT SYSTEM</text>
+</svg>
