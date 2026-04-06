@@ -1,6 +1,6 @@
 # Elementary School Library Management System
 
-A web-based library management system designed for Philippine elementary schools. Built for schools where books are distributed to grade-level teachers rather than housed in a central library. The system digitizes book inventory, tracks borrowing/returns, manages overdue books, and generates reports.
+A web-based library management system designed for Philippine elementary schools. The system digitizes book inventory, tracks borrowing/returns, manages overdue books, and generates reports.
 
 ## Features
 
